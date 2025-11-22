@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>ES Modules в одном файле</title>
+</head>
+<body>
+  <h1>ES Modules — один файл</h1>
+  <div id="app">Результат появится здесь</div>
+
+  <script type="module">
+    const greet = (name) => `Привет, ${name}!`;
+    const nowISO = () => new Date().toISOString();
+
+    const app = document.getElementById('app');
+
+    console.log(greet('Мир'));
+    console.log('Текущее время:', nowISO());
+
+    app.textContent = greet('Мир') + ' Сейчас: ' + nowISO();
+  </script>
+</body>
+</html>
